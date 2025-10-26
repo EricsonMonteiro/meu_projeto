@@ -3,7 +3,7 @@ import './App.css';
 import SayMyName from './componentes/SayMyName'
 import Pessoa from './componentes/Pessoa'
 import Frase from './componentes/Frase';
-
+import List from './componentes/List';
 
 
 function App() {
@@ -23,7 +23,7 @@ function App() {
      idade="22" 
      profissao="Desenvolvedor" 
      foto="https://picsum.photos/150"/>
-
+    <List/>
     </div>
   );
 }
